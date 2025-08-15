@@ -1,0 +1,7 @@
+HEAD
+Estoy de camino a aprobar el examen DEVASC de DevNet
+
+Estoy de camino a aprobar el examen DEVASC de NetACad
+test
+¡Estoy empezando a entender Git!
+Este texto se agregó originalmente en la rama de características
